@@ -22,4 +22,4 @@ public class RandomNumbersGame{
         }
         System.out.printf("Congratulations! You guessed the right number.%nIt took you %d tries.%n", count);
     }
-}
+} d
