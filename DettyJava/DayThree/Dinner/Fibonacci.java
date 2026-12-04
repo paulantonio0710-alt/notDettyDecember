@@ -1,6 +1,5 @@
 public class Fibonacci{
     public static void main(String[] args){
-        int[] fibNumbers = new int[100];
         int fibFirstDigit = 1;
         int fibSecondDigit = 1;
         for(int count = 0; count <= 11;count++){
